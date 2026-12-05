@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{--bg:#f4f1ea;--card:#fffdf9;--tx:#14213d;--mut:#5d667a;--bd:#e2ddd0;--pri:#14213d;--pri2:#1d2f57;--acc:#b8862b;--soft:#efe9d9;--c-new:#6b7280;--c-review:#b8862b;--c-progress:#2a6f97;--c-done:#2f7d5b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1424;--card:#151e34;--tx:#eceff6;--mut:#9ba5bd;--bd:#26314c;--pri:#0a1020;--pri2:#16213b;--acc:#e0b25a;--soft:#1d2842;--c-new:#8b93a5;--c-review:#e0b25a;--c-progress:#5aa7d4;--c-done:#58b98c}}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);overflow-x:hidden}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+
+/* رسوم الهيرو المتحركة */
+.art{width:100%;height:auto;max-height:420px}
+.fl{animation:fl 5s ease-in-out infinite}.fl2{animation:fl 6.5s ease-in-out infinite reverse}
+@keyframes fl{50%{transform:translateY(-12px)}}
+.ln{stroke-dasharray:6 8;animation:dash 14s linear infinite}@keyframes dash{to{stroke-dashoffset:-140}}
+.bl{animation:bl 3s ease-in-out infinite}@keyframes bl{50%{opacity:.35}}
+.tk{display:flex;gap:44px;width:max-content;animation:mq 32s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
